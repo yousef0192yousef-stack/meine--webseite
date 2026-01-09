@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Youssef Bakhit - Meine Website</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lato&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<style>
+    /* إعدادات أساسية */
+    html {
+        scroll-behavior: smooth; /* تفعيل التنقل السلس */
+    }
+
+    body {
+        font-family: 'Lato', sans-serif;
+        margin: 0;
+        padding: 0;
+        color: #ffffff;
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        background-image: url("layered-waves-haikei.png");
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        position: relative;
+    }
+
+    /* فلتر خلفية داكن */
+    body::before {
+        content: "";
+        position: absolute;
+        top:0; left:0; right:0; bottom:0;
+        background: rgba(0,0,0,0.7);
+        z-index: 0;
+    }
+
+    /* Navbar */
+    .navigation {
+        background-color: rgba(0,0,0,0.8);
+        padding: 15px 20px;
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        position: sticky;
+        top: 0;
+        z-index: 10;
+    }
+
+    .navigation a {
+        color: white;
+        text-decoration: none;
+        margin: 0 15px;
+        font-weight: bold;
+        font-size: 16px;
+    }
+
+    .navigation a:hover {
+        text-decoration: underline;
+    }
+
+    /* أيقونة Instagram أعلى اليمين */
+    .insta-icon {
+        position: fixed;
+        top: 15px;
+        right: 20px;
+        font-size: 28px;
+        color: #E1306C;
+        z-index: 15;
+        transition: transform 0.3s;
+    }
+
+    .insta-icon:hover {
+        transform: scale(1.2);
+    }
+
+    /* Hauptcontainer - النصوص على اليسار */
+    .container {
+        flex: 1;
+        position: relative;
+        z-index: 1;
+        padding: 60px 10%;
+        text-align: left;
+        display: flex;
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .container h1 {
+        font-size: 48px;
+        margin-bottom: 10px;
+    }
+
+    .container h2 {
+        font-size: 32px;
+        margin-top: 30px;
+    }
+
+    .container p, .container ul {
+        font-size: 20px;
+        max-width: 800px;
+        line-height: 1.6;
+    }
+
+    .container ul {
+        list-style-type: disc;
+        margin-left: 30px;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+        .container h1 { font-size: 36px; }
+        .container h2 { font-size: 26px; }
+        .container p, .container ul { font-size: 18px; }
+        .navigation a { font-size: 14px; margin: 0 10px; }
+        .insta-icon { font-size: 24px; top: 10px; right: 15px; }
+    }
+</style>
+</head>
+<body>
+    <!-- Navbar -->
+    <div class="navigation">
+        <a href="#home">Home</a>
+        <a href="#about">Über mich</a>
+        <a href="#content">Was Sie finden</a>
+        <a href="#goal">Ziel</a>
+        <a href="#note">Hinweis</a>
+    </div>
+
+    <!-- أيقونة Instagram أعلى اليمين -->
+    <a href="https://www.instagram.com/yousefalatahir/" target="_blank" class="insta-icon"><i class="fab fa-instagram"></i></a>
+
+    <!-- Hauptinhalt -->
+    <div class="container" id="home">
+        <h1>Willkommen auf meiner Website</h1>
+        <p>Mein Name ist <strong>Youssef Bakhit</strong>. Dies ist eine kleine Beispiel-Website mit nur einer Seite.</p>
+
+        <h2 id="about">Über mich</h2>
+        <p>Ich interessiere mich für Webdesign und Webentwicklung. Auf dieser Seite teste ich Layouts, Farben und einfache Funktionen.</p>
+
+        <h2 id="content">Was Sie hier finden</h2>
+        <ul>
+            <li>Ein klares und modernes Design</li>
+            <li>Eine einfache Struktur</li>
+            <li>Inhalte zum Testen und Lernen</li>
+        </ul>
+
+        <h2 id="goal">Ziel dieser Website</h2>
+        <p>Das Ziel ist es, meine Fähigkeiten Schritt für Schritt zu verbessern und praktische Erfahrungen zu sammeln.</p>
+
+        <h2 id="note">Hinweis</h2>
+        <p>Diese Website befindet sich noch im Aufbau. Inhalte und Design werden regelmäßig angepasst.</p>
+    </div>
+</body>
+</html>
